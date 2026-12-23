@@ -1,0 +1,36 @@
+TempFlow uses these parts by others, unchanged. Full license texts are in the "licenses" folder, or where noted.
+
+Sensors and fans
+  LibreHardwareMonitorLib 0.9.6   MPL-2.0      https://github.com/LibreHardwareMonitor/LibreHardwareMonitor
+    (it contains PawnIO.Modules   LGPL-2.1     https://github.com/namazso/PawnIO.Modules)
+  RAMSPDToolkit                   MPL-2.0      https://github.com/Blacktempel/RAMSPDToolkit
+  DiskInfoToolkit                 MPL-2.0      https://github.com/Blacktempel/DiskInfoToolkit
+  BlackSharp.Core                 MPL-2.0      https://github.com/Blacktempel/BlackSharp
+  HidSharp                        Apache-2.0   https://github.com/IntergatedCircuits/HidSharp
+  Task Scheduler Managed Wrapper  MIT          https://github.com/dahall/TaskScheduler
+  Microsoft .NET libraries        MIT          https://github.com/dotnet/runtime
+    (System.*.dll, Microsoft.Bcl.*.dll)
+
+Sensor driver
+  PawnIO 2.1.0                    the official installer, passed on unmodified as its author allows. It shows its own
+                                  terms when it installs. Source: GPL-2.0, https://github.com/namazso/PawnIO
+                                  TempFlow isn't made or endorsed by the PawnIO project.
+
+Lights of other brands (only if you choose it)
+  OpenRGB 1.1                     not included: setup downloads the official installer from OpenRGB's own page. A separate
+                                  app, GPL-2.0, https://openrgb.org. TempFlow isn't made or endorsed by the OpenRGB project.
+
+Python and its libraries          (license texts: runtime\LICENSE.txt, and next to each library under pylib)
+  Python 3.13                     PSF          https://www.python.org/
+  pythonnet, clr_loader           MIT          https://github.com/pythonnet
+  pywebview                       BSD-3        https://github.com/r0x0r/pywebview
+  Microsoft Edge WebView2 SDK     BSD-3        https://www.nuget.org/packages/Microsoft.Web.WebView2
+  pystray                         LGPL-3.0     https://github.com/moses-palmer/pystray
+  Pillow                          MIT-CMU      https://github.com/python-pillow/Pillow
+  bottle, six                     MIT          https://github.com/bottlepy/bottle  https://github.com/benjaminp/six
+  cffi                            MIT-0        https://github.com/python-cffi/cffi
+  pycparser                       BSD-3        https://github.com/eliben/pycparser
+  proxy_tools                     BSD-3        https://github.com/jtushman/proxy_tools
+  typing_extensions               PSF          https://github.com/python/typing_extensions
+
+You can replace pystray and the other libraries with your own versions: they are ordinary files under pylib and lhm.
