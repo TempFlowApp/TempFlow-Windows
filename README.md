@@ -13,6 +13,7 @@ For 64-bit Windows 10 and 11.
 - **Temperatures:** processor, graphics card, motherboard and drives, with load and power. Anything close to its limit turns red.
 - **Fans:** every fan with its own preset, fixed speed or temperature curve, or one preset for all of them.
 - **Lighting:** your motherboard, memory, graphics card, keyboard, mouse and more, from almost any brand. Colors, effects and saved looks that change as you adjust them, or lights that follow your processor's temperature.
+- **Screen Ambience:** lights that match your game or film, live. One color for all, a side of the screen for each light, or slow and soft for films. TempFlow asks first, looks at the screen on your PC only, and never saves or sends a picture. Lights that can't change color quickly keep their own look.
 - **Sets itself up:** the first time it opens, TempFlow looks for your processor, graphics card, motherboard, fans, drives and lights, and shows you what it found.
 - **13 color themes.**
 
