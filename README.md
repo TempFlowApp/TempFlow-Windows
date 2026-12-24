@@ -45,8 +45,8 @@ TempFlow is new and has been tried on few real PCs so far. If something is missi
 - Your fans stay on automatic until you change them.
 - TempFlow never sets a processor fan below 25 %, a case fan below 20 % or a graphics card fan below 30 %.
 - USB fan controllers have no automatic mode of their own. TempFlow leaves them alone until you set them, and when you quit, those fans keep a steady 60 %. Some older NZXT Grid controllers go to 40 % when TempFlow opens.
-- If the processor reaches 90 °C or the graphics card 85 °C, every fan you control with TempFlow goes to 100 % until it has cooled down.
-- When you quit TempFlow, your motherboard takes its fans back. Closing the window only hides it: right-click the tray icon and choose **Quit**. Ending it in Task Manager can leave a fan at its last speed until you open TempFlow again or restart.
+- If the processor reaches 90 °C or the graphics card 85 °C, every fan you control with TempFlow goes to 100 % until it has cooled down. If a temperature can't be read anymore, the fans that depend on it go back to automatic.
+- When you quit TempFlow, your motherboard takes its fans back. Closing the window only hides it: right-click the tray icon and choose **Quit**. Ending its fan service in Task Manager leaves the fans at their last speed. Open TempFlow again to have them looked after, and restart your PC to give them back.
 
 There are no accounts, ads or tracking. TempFlow only answers on your own PC, and copies on different PCs never connect to each other. If you also use HomeOS on the same PC, it can show TempFlow's readings. The only thing TempFlow loads from the internet is its font, from Google Fonts.
 
