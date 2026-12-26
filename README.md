@@ -19,7 +19,11 @@ For 64-bit Windows 10 and 11.
 
 <p><img src="docs/pictures/fans.png" width="49%" alt="A fan's curve on the Fans page"> <img src="docs/pictures/lighting.png" width="49%" alt="The Lighting page"></p>
 
-## What's new in 2.6.0
+## What's new in 2.6.1
+
+- **TempFlow fills big and ultrawide screens.** From 1,600 pixels wide, every page uses the whole width, and on large screens text and controls are bigger too.
+
+And in 2.6.0:
 
 - **Check my fans** finds out how much power each fan needs, and keeps the ones going that get too little.
 - **Safer cooling:** TempFlow remembers that your PC was too hot when its fan service starts again, and names a fan that doesn't go to full speed.
@@ -37,7 +41,7 @@ For 64-bit Windows 10 and 11.
 
 To update, run the newest `TempFlow-Setup.exe`. Your settings stay.
 
-To check your download of 2.6.0, run `Get-FileHash TempFlow-Setup.exe` in PowerShell. It has to say `247CB7238F7A7CA49EE73662BD45742B682E55FC98787BB4F88C55698BDAA3F2`.
+To check your download of 2.6.1, run `Get-FileHash TempFlow-Setup.exe` in PowerShell. It has to say `CE2C624805AFFA77A05FA967D07DDA99CAEE774698A15F77314497FF4082772D`.
 
 ## Will it work on my PC?
 
