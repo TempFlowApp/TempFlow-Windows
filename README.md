@@ -19,6 +19,13 @@ For 64-bit Windows 10 and 11.
 
 <p><img src="docs/pictures/fans.png" width="49%" alt="A fan's curve on the Fans page"> <img src="docs/pictures/lighting.png" width="49%" alt="The Lighting page"></p>
 
+## What's new in 2.6.0
+
+- **Check my fans** finds out how much power each fan needs, and keeps the ones going that get too little.
+- **Safer cooling:** TempFlow remembers that your PC was too hot when its fan service starts again, and names a fan that doesn't go to full speed.
+- **Brightness works on Gigabyte boards.** They may also look dimmer than before at the same setting, because TempFlow is gentler with them now.
+- **A light that hangs no longer holds up the page,** and one that stopped working is opened again by itself.
+
 ## Install it
 
 1. Close other fan apps, such as FanControl, MSI Afterburner or Armoury Crate. Two apps controlling the same fans get in each other's way.
@@ -26,9 +33,11 @@ For 64-bit Windows 10 and 11.
 3. Windows may say **"Windows protected your PC"**, because the app isn't signed yet. Click **More info**, then **Run anyway**.
 4. Click **Yes** when Windows asks for permission, then choose what TempFlow may do. You're only asked during setup.
 5. If your PC doesn't have it yet, setup also adds [PawnIO](https://pawnio.eu/), the driver that reads the sensors. It shows its own terms first. If you want the lights of other brands, setup also downloads [OpenRGB](https://openrgb.org/), a free app (23 MB).
-6. TempFlow opens and shows what it found on your PC. It can measure how fast your fans go, which is loud for about 10 seconds. You can skip that.
+6. TempFlow opens and shows what it found on your PC. It can check what each of your fans needs, which takes less than 2 minutes and is loud. You can skip that.
 
 To update, run the newest `TempFlow-Setup.exe`. Your settings stay.
+
+To check your download of 2.6.0, run `Get-FileHash TempFlow-Setup.exe` in PowerShell. It has to say `247CB7238F7A7CA49EE73662BD45742B682E55FC98787BB4F88C55698BDAA3F2`.
 
 ## Will it work on my PC?
 
@@ -43,13 +52,14 @@ TempFlow is new and has been tried on few real PCs so far. If something is missi
 
 ## Is it safe for my PC?
 
-- Your fans stay on automatic until you change them.
-- TempFlow never sets a processor fan below 25 %, a case fan below 20 % or a graphics card fan below 30 %.
+- Your fans stay on automatic until you change them. **Auto** gives them all back, also fans without a speed reading and connections that TempFlow doesn't list.
+- TempFlow never sets a fan below 30 %, because some fans stop when they get less. A fan that needs even more gets more, and TempFlow remembers it.
+- **Check my fans** finds out what every fan needs, while the lights inside your PC change. When your motherboard gives a fan too little power on Auto, TempFlow runs that fan, and says so on the page. When TempFlow is closed, the motherboard runs it again.
 - USB fan controllers have no automatic mode of their own. TempFlow leaves them alone until you set them, and when you quit, those fans keep a steady 60 %. Some older NZXT Grid controllers go to 40 % when TempFlow opens.
-- If the processor reaches 90 °C or the graphics card 85 °C, every fan you control with TempFlow goes to 100 % until it has cooled down. If a temperature can't be read anymore, the fans that depend on it go back to automatic.
-- When you quit TempFlow, your motherboard takes its fans back. Closing the window only hides it: right-click the tray icon and choose **Quit**. Ending its fan service in Task Manager leaves the fans at their last speed. Open TempFlow again to have them looked after, and restart your PC to give them back.
+- If the processor reaches 90 °C or the graphics card 85 °C, every fan goes to 100 % until it has cooled down, also on Auto. If a temperature can't be read anymore, the fans that depend on it go back to automatic. A fan that doesn't follow is tried again every second, and TempFlow tells you which one it is.
+- When you quit TempFlow, your motherboard takes its fans back. Closing the window only hides it: right-click the tray icon and choose **Quit**. Ending its fan service in Task Manager leaves the fans at their last speed. Open TempFlow again to have them looked after, and restart your PC to give them back. Until then TempFlow keeps cooling with them, also on Auto, and says which ones.
 
-There are no accounts, ads or tracking. TempFlow only answers on your own PC, and copies on different PCs never connect to each other. If you also use HomeOS on the same PC, it can show TempFlow's readings. The only thing TempFlow loads from the internet is its font, from Google Fonts.
+There are no accounts, ads or tracking. TempFlow only answers on your own PC, and copies on different PCs never connect to each other. The only thing TempFlow loads from the internet is its font, from Google Fonts.
 
 ## Uninstall it
 
